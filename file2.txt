@@ -1,2 +1,4 @@
 File 2 for git Course
 More changes in File 2
+
+Third change in file 2
