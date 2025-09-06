@@ -1,0 +1,3 @@
+Here I am creating a basic frame of footer
+
+added more text in footer
