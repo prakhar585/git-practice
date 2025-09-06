@@ -1,0 +1,6 @@
+Fixed file to fix the bug on the bug fix branch
+
+
+Second bug
+
+Third bug
